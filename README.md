@@ -5,7 +5,7 @@ Runnable examples for the **[Realtor.com Property Scraper — US Listings | from
 Scrape for-sale, for-rent, and recently-sold listings from Realtor.com into clean JSON — address, price, beds, baths, sqft, coordinates, status, and more. No proxy needed. Every result ships a parse_confidence score.
 
 ## What you get per record
-see the actor's output schema on the Store page
+`address` · `baths` · `beds` · `city` · `latitude` · `list_date` · `longitude` · `lot_sqft` · `parse_confidence` · `photo_url` · `price` · `property_id` · `property_type` · `sqft` · `state` · `status` · `url` · `warnings` · `zip`
 
 ## Quickstart
 1. Get your Apify token: <https://console.apify.com/account/integrations>
@@ -15,6 +15,7 @@ see the actor's output schema on the Store page
 |---|---|
 | Python (`apify-client`) | [`examples/python/run.py`](examples/python/run.py) |
 | JavaScript (`apify-client`) | [`examples/javascript/run.js`](examples/javascript/run.js) |
+| Sample output (real records) | [`examples/sample_output.json`](examples/sample_output.json) |
 
 ## Example input
 ```json
